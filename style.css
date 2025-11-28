@@ -1,0 +1,37 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f0f0f0;
+}
+
+#game-container {
+    width: 600px;
+    height: 200px;
+    border: 3px solid #333;
+    margin: 20px auto;
+    position: relative; /* Essencial para posicionar os elementos internos */
+    overflow: hidden; /* Esconde o que sair da tela */
+    background-color: #eee;
+}
+
+#player {
+    width: 30px;
+    height: 30px;
+    background-color: #3498db; /* Azul */
+    position: absolute;
+    bottom: 0; /* Começa no chão */
+    left: 50px; /* Posição fixa à esquerda */
+    border: 2px solid #2980b9;
+    box-sizing: border-box;
+}
+
+#obstacle {
+    width: 20px;
+    height: 40px; /* Um "espinho" */
+    background-color: #e74c3c; /* Vermelho */
+    position: absolute;
+    bottom: 0;
+    right: -20px; /* Começa fora da tela, à direita */
+    border: 2px solid #c0392b;
+    box-sizing: border-box;
+}
